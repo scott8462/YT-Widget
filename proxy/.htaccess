@@ -2,8 +2,7 @@
 
 # Block direct browser access to config.php
 <Files "config.php">
-    Order allow,deny
-    Deny from all
+    Require all denied
 </Files>
 
 # Block access to cache directory
@@ -30,6 +29,5 @@
 
 # Only api-proxy.php is publicly callable
 <FilesMatch "^(?!api-proxy\.php).*\.php$">
-    Order allow,deny
-    Deny from all
+    Require all denied
 </FilesMatch>

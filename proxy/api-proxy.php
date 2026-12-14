@@ -75,7 +75,7 @@ $yt_url = $yt_base . urlencode($endpoint);
 
 // Carry through safe query params (everything except 'endpoint')
 $safe_params = [];
-$allowed_params = ['part', 'id', 'channelId', 'playlistId', 'maxResults', 'pageToken', 'chart', 'regionCode', 'hl', 'myRating', 'order', 'q'];
+$allowed_params = ['part', 'id', 'channelId', 'playlistId', 'maxResults', 'pageToken', 'chart', 'regionCode', 'hl', 'myRating', 'order', 'q', 'eventType', 'type'];
 foreach ($allowed_params as $param) {
     if (isset($_GET[$param]) && $_GET[$param] !== '') {
         $safe_params[$param] = $_GET[$param];
